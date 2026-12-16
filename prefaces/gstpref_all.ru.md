@@ -6,14 +6,14 @@ Per-page files: `gstprefNN.ru.md`. Index: [README.md](https://github.com/gasyoun
 
 ## Contents
 
-- [Страница 01 — Title (vol. 1)](#страница-01-title-vol-1)
-- [Страница 02 — Dedication (vol. 1)](#страница-02-dedication-vol-1)
-- [Страница 03 — Remarks, 1 (vol. 1)](#страница-03-remarks-1-vol-1)
-- [Страница 04 — Remarks, 2 (vol. 1)](#страница-04-remarks-2-vol-1)
-- [Страница 05 — Corrections (vol. 1)](#страница-05-corrections-vol-1)
-- [Страница 06 — Corrections (vol. 1)](#страница-06-corrections-vol-1)
-- [Страница 07 — Title, vol. 1 part 3 (vol. 1)](#страница-07-title-vol-1-part-3-vol-1)
-- [Страница 08 — Title, vol. 1 part 4 (vol. 1)](#страница-08-title-vol-1-part-4-vol-1)
+- [Страница 01 — Title (vol. 1)](#страница-01--title-vol-1)
+- [Страница 02 — Dedication (vol. 1)](#страница-02--dedication-vol-1)
+- [Страница 03 — Remarks, 1 (vol. 1)](#страница-03--remarks-1-vol-1)
+- [Страница 04 — Remarks, 2 (vol. 1)](#страница-04--remarks-2-vol-1)
+- [Страница 05 — Corrections (vol. 1)](#страница-05--corrections-vol-1)
+- [Страница 06 — Corrections (vol. 1)](#страница-06--corrections-vol-1)
+- [Страница 07 — Title, vol. 1 part 3 (vol. 1)](#страница-07--title-vol-1-part-3-vol-1)
+- [Страница 08 — Title, vol. 1 part 4 (vol. 1)](#страница-08--title-vol-1-part-4-vol-1)
 
 ---
 
